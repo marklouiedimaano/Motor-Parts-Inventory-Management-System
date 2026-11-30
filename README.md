@@ -135,37 +135,52 @@ The following technologies and tools are used in developing the project:
 
 👨‍💻 8. Team Members and Roles
 
-Team Member| Assigned Role
-Jessie Boy Garcia| Team Leader
-Mark Louie Dimaano| Documentation
-Ser James Abante| Lead Programmer
-KlarkLevin John Dollete| Assistant Programmer
+<table>
+  <tr>
+    <th></th>
+    <th>Name &amp; Role</th>
+  </tr>
 
-📋 Responsibilities
+  <tr>
+    <td><img src="images/jessie-boy-garcia.jpg" width="100" height="100" alt="Jessie Boy Garcia"></td>
+    <td>
+      <strong>Garcia, Jessie Boy</strong> — Team Leader<br/>
+      <a href="https://github.com/garciajessie713-bit" target="_blank">
+        <img src="https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white" alt="GitHub">
+      </a>
+    </td>
+  </tr>
 
-1. Jessie Boy Garcia – Team Leader
+  <tr>
+    <td><img src="images/mark-louie-dimaano.jpg" width="100" height="100" alt="Mark Louie Dimaano"></td>
+    <td>
+      <strong>Dimaano, Mark Louie</strong> — Documentation<br/>
+      <a href="https://github.com/marklouiedimaano" target="_blank">
+        <img src="https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white" alt="GitHub">
+      </a>
+    </td>
+  </tr>
 
-- Leads and coordinates the development team.
-- Assigns tasks and monitors project progress.
-- Ensures that project requirements are completed.
+  <tr>
+    <td><img src="images/ser-james-abante.jpg" width="100" height="100" alt="Ser James Abante"></td>
+    <td>
+      <strong>Abante, Ser James</strong> — Lead Programmer<br/>
+      <a href="https://github.com/hlllilo" target="_blank">
+        <img src="https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white" alt="GitHub">
+      </a>
+    </td>
+  </tr>
 
-2. Mark Louie Dimaano – Documentation
-
-- Prepares the project documentation and README file.
-- Organizes project descriptions, objectives, and technical information.
-- Documents the system's features and instructions.
-
-3. Ser James Abante – Lead Programmer
-
-- Leads the programming and development of the application.
-- Implements the main system functions and program structure.
-- Ensures that the system operates properly.
-
-4. KlarkLevin John Dollete – Assistant Programmer
-
-- Assists in writing and improving the Java code.
-- Helps identify and fix programming errors.
-- Supports the testing and improvement of system functionality.
+  <tr>
+    <td><img src="images/klarklevin-john-dollete.jpg" width="100" height="100" alt="KlarkLevin John Dollete"></td>
+    <td>
+      <strong>Dollete, KlarkLevin John</strong> — Assistant Programmer<br/>
+      <a href="https://github.com/25-04389-sys" target="_blank">
+        <img src="https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white" alt="GitHub">
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
