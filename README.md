@@ -129,7 +129,7 @@ The following technologies and tools are used in developing the project:
 - Collections Framework: LinkedHashMap, TreeMap, TreeSet, and List.
 - Java Streams: Used for searching, filtering, sorting, and calculating inventory data.
 - Documentation: README.md
-- Version Control: Git and GitHub (if used by the team).
+- Version Control: Git and GitHub.
 
 ---
 
