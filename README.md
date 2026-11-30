@@ -301,9 +301,11 @@ This project was developed through the collaboration and contributions of the fo
 
 🙏 Acknowledgement
 
-We would like to acknowledge the efforts and cooperation of all team members who contributed their time, knowledge, and skills to complete the Motor Parts Inventory System. This project demonstrates our understanding of Java programming, Object-Oriented Programming principles, file handling, and inventory management.
-
-Through teamwork and collaboration, we were able to develop an application that provides a practical solution for managing motor parts inventory.
+We would like to acknowledge the efforts and cooperation of all team members who contributed their time,
+knowledge, and skills to complete the Motor Parts Inventory System. This project demonstrates our understanding
+of Java programming, Object-Oriented Programming principles, file handling, and inventory management.
+Through teamwork and collaboration, we were able to develop an application that provides a practical solution for
+managing motor parts inventory.
 
 ---
 
