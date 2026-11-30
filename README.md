@@ -142,7 +142,7 @@ The following technologies and tools are used in developing the project:
   </tr>
 
   <tr>
-    <td><img src="images/jessie-boy-garcia.jpg" width="100" height="100" alt="Jessie Boy Garcia"></td>
+    <td><img src="https://github.com/marklouiedimaano/Motor-Parts-Inventory-Management-System/blob/main/Member/938461090_1658190815783161_7163358413223564069_n.jpg?raw=true" width="100" height="100" alt="Jessie Boy Garcia"></td>
     <td>
       <strong>Garcia, Jessie Boy</strong> — Team Leader<br/>
       <a href="https://github.com/garciajessie713-bit" target="_blank">
@@ -152,7 +152,7 @@ The following technologies and tools are used in developing the project:
   </tr>
 
   <tr>
-    <td><img src="images/mark-louie-dimaano.jpg" width="100" height="100" alt="Mark Louie Dimaano"></td>
+    <td><img src="https://github.com/marklouiedimaano/Motor-Parts-Inventory-Management-System/blob/main/Member/e9a981f2-abbb-4635-8231-9b0fae8e556a.jpg?raw=true" width="100" height="100" alt="Mark Louie Dimaano"></td>
     <td>
       <strong>Dimaano, Mark Louie</strong> — Documentation<br/>
       <a href="https://github.com/marklouiedimaano" target="_blank">
@@ -162,20 +162,20 @@ The following technologies and tools are used in developing the project:
   </tr>
 
   <tr>
-    <td><img src="images/ser-james-abante.jpg" width="100" height="100" alt="Ser James Abante"></td>
+    <td><img src="https://github.com/marklouiedimaano/Motor-Parts-Inventory-Management-System/blob/main/Member/934765429_1069537192813907_578527478113145138_n.jpg?raw=true" width="100" height="100" alt="Ser James Abante"></td>
     <td>
       <strong>Abante, Ser James</strong> — Lead Programmer<br/>
-      <a href="https://github.com/hlllilo" target="_blank">
+      <a href="https://github.com/25-04389-sys" target="_blank">
         <img src="https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white" alt="GitHub">
       </a>
     </td>
   </tr>
 
   <tr>
-    <td><img src="images/klarklevin-john-dollete.jpg" width="100" height="100" alt="KlarkLevin John Dollete"></td>
+    <td><img src="https://github.com/marklouiedimaano/Motor-Parts-Inventory-Management-System/blob/main/Member/936083308_29330782026588032_9050690103307996879_n.jpg?raw=true" width="100" height="100" alt="KlarkLevin John Dollete"></td>
     <td>
       <strong>Dollete, KlarkLevin John</strong> — Assistant Programmer<br/>
-      <a href="https://github.com/25-04389-sys" target="_blank">
+      <a href="https://github.com/hlllilo" target="_blank">
         <img src="https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white" alt="GitHub">
       </a>
     </td>
